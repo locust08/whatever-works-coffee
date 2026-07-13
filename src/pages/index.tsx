@@ -2,7 +2,7 @@ import Head from 'next/head';
 import { ArrowRight, MapPin, MessageCircle, Phone } from 'lucide-react';
 
 const whatsappLink =
-  'https://wa.me/601170073191?text=Hi%20Whatever%20Works%20Coffee%2C%20I%20want%20to%20ask%20about%20your%20menu.';
+  'https://wa.me/601170073191?text=Hi%20WWC.%20I%20have%20an%20enquiry.';
 
 const topSellers = [
   {
